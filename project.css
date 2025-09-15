@@ -1,0 +1,542 @@
+body {
+  scroll-behavior: smooth;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #fff;
+  padding: 10px;
+  position: sticky;
+  top: 0;
+}
+
+nav {
+  background-color: ivory;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  margin: 10px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav h1 {
+  font-size: xx-large;
+  color: midnightblue;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  text-decoration: none;
+  color: midnightblue;
+  font-weight: 900;
+  transition: color 0.3s;
+}
+
+.nav-links li a:hover {
+  color: khaki;
+}
+
+.nav-links li a:active {
+  color: #e3eeff;
+}
+
+
+#Home-page {
+  background-image: url("https://www.decorilla.com/online-decorating/wp-content/uploads/2023/06/Navy-blue-and-white-living-room-interior-design-by-Decorilla.jpg");
+  height: 100vh;
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+}
+
+#Home-page h1 {
+  margin: 5px 0;
+  line-height: 1.2;
+  color: midnightblue;
+}
+
+#Home-page h2 {
+  margin: 5px 0;
+  line-height: 1.3;
+}
+
+#Home-page h4 {
+  margin: 8px 0;
+  line-height: 1.4;
+}
+
+#Home-page button {
+  margin-top: 15px;
+}
+
+.btn {
+  padding: 10px;
+  margin: 10px;
+  border-radius: 20px;
+  background-color: teal;
+  color: white;
+}
+
+.btn:hover {
+  background-color: ivory;
+  color: black;
+}
+
+
+#gallery-page {
+  background-color: seashell;
+  padding: 50px 20px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+#gallery-page h1 {
+  text-align: center;
+  margin-bottom: 10px;
+  color: rgb(7, 182, 182);
+  font-size: 2.1em;
+}
+
+#gallery-page h2 {
+  color: salmon;
+}
+
+#gallery-page p {
+  margin-bottom: 20px;
+  color: salmon;
+}
+
+.slideshow-container {
+  max-width: 800px;
+  background-size: cover;
+  height: 400px;
+  background: #fff;
+  display: flex;
+  margin: 20px auto;
+  padding: 20px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.mySlides {
+  display: none;
+  width: 80%;
+  max-width: 900px;
+  margin-bottom: 20px;
+}
+
+.mySlides img {
+  margin: auto;
+  width: 100%;
+  height: 400px;
+  max-height: 400px;
+  display: block;
+  object-fit: cover;
+  transition: all 0.3s ease;
+}
+
+.dots {
+  text-align: center;
+  margin-top: 15px;
+}
+
+.dot {
+  display: inline-block;
+  height: 12px;
+  width: 12px;
+  margin: 0 4px;
+  background-color: #bbb;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.active {
+  background-color: black;
+}
+
+.filter-dropdown {
+  text-align: center;
+  margin: 25px 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.filter-dropdown label {
+  font-weight: 600;
+  margin-right: 12px;
+  color: #333;
+  font-size: 16px;
+}
+
+.filter-dropdown select {
+  padding: 10px 15px;
+  border-radius: 6px;
+  border: 1.5px solid salmon;
+  background-color: #fff;
+  color: #333;
+  font-weight: 500;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  min-width: 180px;
+}
+
+.filter-dropdown select:focus {
+  border-color: #ff7f50;
+  box-shadow: 0 2px 8px rgba(255, 127, 80, 0.2);
+  outline: none;
+}
+
+.filter-dropdown select option {
+  padding: 8px 10px;
+  background-color: #ffd4c4;
+  color: #333;
+  font-weight: 500;
+}
+
+.filter-dropdown select option:hover {
+  background-color: #ff7f50;
+}
+
+.filter-dropdown select option:checked {
+  background-color: salmon;
+  color: #fff;
+}
+
+
+.gallery {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 20px;
+  text-align: center;
+}
+
+.gallery .item img {
+  width: 100%;
+  height: 300px;
+  object-fit: contain;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.gallery .item-center {
+  grid-column: span 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.gallery .item-center img {
+  width: 30%;
+}
+
+.gallery p {
+  margin-top: 7px;
+  font-size: 25px;
+  color: rgb(235, 2, 122);
+}
+
+
+#living {
+  background-color: ivory;
+}
+
+.headings h2 {
+  font-size: 2.1em;
+  text-align: center;
+  color: midnightblue;
+}
+
+.headings-2 h2 {
+  text-align: center;
+  color: midnightblue;
+  padding: 10px;
+}
+
+.headings-2 p {
+  font-size: 1.2em;
+  text-align: center;
+  color: midnightblue;
+  padding: 10px;
+  font-style: italic;
+}
+
+.living-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin-top: 40px;
+}
+
+.living-gallery .grid img {
+  width: 100%;
+  display: block;
+  height: 280px;
+  object-fit: contain;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+  transition: transform 0.35 ease;
+}
+
+.living-gallery .grid img:hover {
+  transform: scale(1.05);
+}
+
+.living-gallery p {
+  margin-top: 8px;
+  color: midnightblue;
+  text-align: center;
+  font-size: 1.3em;
+}
+
+
+#bedroom {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 10px;
+  background: linear-gradient(to right, #f3e7e9, #e3eeff);
+  color: #2c3e50;
+}
+
+.intro {
+  text-align: center;
+  padding: 40px 20px;
+  background: #d4a373;
+  color: white;
+  border-radius: 30px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.intro h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.intro p {
+  font-size: 1.2em;
+  font-style: italic;
+}
+
+.bedroom-gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  padding: 30px;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.card p {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #6c9bcf;
+  font-size: 1.1em;
+}
+
+
+#kitchen {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: snow;
+  color: #fff;
+  text-align: center;
+  padding-bottom: 40px;
+}
+.kitchen-heads {
+  padding: 30px;
+}
+.kitchen-heads h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: tomato;
+}
+.kitchen-heads p {
+  font-size: 1.2em;
+  font-style: italic;
+  color: tomato;
+}
+.kitchen-gallery {
+  display: grid;
+  gap: 25px;
+  padding: 20px;
+  max-width: 1100px;
+  margin: 0 auto;
+  grid-template-columns: 1fr;
+}
+.box {
+  display: flex;
+  align-items: center;
+  background: white;
+  gap: 20px;
+  margin: 20px auto;
+  padding: 20px;
+  max-width: 850px;
+  text-align: left;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+.box img {
+  width: 320px;
+  height: 250px;
+  padding: 10px;
+  object-fit: cover;
+  display: block;
+  border-radius: 10px;
+}
+.box p {
+  background: #ff8c42;
+  margin: 10px;
+  padding: 10px;
+  font-style: oblique;
+  font-weight: bold;
+  color: white;
+  font-size: 1rem;
+}
+.right {
+  flex: 1;
+  text-align: left;
+  font-family: Arial, sans-serif;
+}
+.tag {
+  display: inline-block;
+  margin: 8px;
+  background: #ff8c42;
+  padding: 5px;
+  border-radius: 20px;
+  font-size: 14px;
+  color: white;
+}
+.box .desc {
+  margin: 0;
+  font-size: 1 rem;
+  color: #333;
+  line-height: 1.6;
+  background-color: white;
+}
+
+
+.back-btn {
+  display: inline-block;
+  margin: 20px;
+  padding: 10px;
+  border-radius: 6px;
+  text-decoration: none;
+  background: coral;
+  color: black;
+  margin-left: 90%;
+  transition: 0.3s;
+}
+.back-btn:hover {
+  background: tomato;
+}
+.back-btn a {
+  text-decoration: none;
+  font-size: 1rem;
+  color: #0b3d46;
+  transition: 0.3s;
+}
+
+
+#contact {
+  background: url('https://images.squarespace-cdn.com/content/v1/650080058b1af25b1e082538/cc6570dd-23c6-49d8-aae6-fdf90b2dd076/Contact-Us-Banner.jpg?format=1000w') no-repeat center center/cover;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.contact-container {
+  background: rgba(0, 0, 0, 0.6);
+  padding: 40px;
+  border-radius: 10px;
+  width: 75%;
+  max-width: 850px;
+  color: white;
+}
+.contact-container h2 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.contact-container p {
+  text-align: center;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+.contact-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+.form-group label {
+  margin-bottom: 6px;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+  font-size: 0.95rem;
+}
+.form-group textarea {
+  resize: none;
+  height: 120px;
+}
+.full-width {
+  grid-column: span 2;
+}
+button {
+  grid-column: span 2;
+  padding: 12px;
+  background: tomato;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #e74c3c;
+}

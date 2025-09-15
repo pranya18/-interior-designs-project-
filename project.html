@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="project.css">
+</head>
+
+<body>
+
+  <header>
+    <nav>
+      <h1>Interior Decoration Ideas</h1>
+      <ul class="nav-links">
+        <li><a href="#Home-page">Home</a></li>
+        <li><a href="#living">Living Room</a></li>
+        <li><a href="#bedroom">Bedroom</a></li>
+        <li><a href="#kitchen">Kitchen</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="Home-page">
+    <h1 class="heading1">Home Interior Designs</h1>
+    <h2>Get inspired to transform your home into a stylish, comfortable space.</h2><br>
+    <h4>Explore beautiful and modern designs for your Living Room, Bedroom, Kitchen, and more. </h4>
+    <button class="btn" onclick="location.href='#gallery-page'">Explore Gallery</button>
+  </section>
+
+
+  <section id="gallery-page">
+    <h1 class="Gallery">Gallery</h1>
+    <h2 class="Gallery">Welcome to Our Gallery, Discover your Dream Space!</h2>
+    <p class="Gallery">A collection of modern home interiors.</p>
+
+    <div class="slideshow-container">
+      <div class="mySlides"><img
+          src="https://media.designcafe.com/wp-content/uploads/2020/06/07112436/contemporary-living-room-with-wooden-furniture-768x461.jpg"
+          alt="Living Room"></div>
+      <div class="mySlides"><img
+          src="https://5.imimg.com/data5/SELLER/Default/2023/12/369561640/LB/ZW/PS/95995819/simple-bedroom-interior-designs-500x500.jpg"
+          alt="Bedroom"></div>
+      <div class="mySlides"><img
+          src="https://gotohomerepair.com/wp-content/uploads/2017/02/Contemporary-Kitchen-With-Banquette-Dining-Area.jpg"
+          alt="Kitchen"></div>
+    </div>
+
+    <div class="dots">
+      <span class="dot"></span>
+      <span class="dot"></span>
+      <span class="dot"></span>
+    </div>
+    <hr>
+
+    <h2 class="Gallery">Category Glimpses</h2>
+
+    <div class="filter-dropdown">
+      <label for="categorySelect">Go to Category:</label>
+      <select id="categorySelect" onchange="goToSection(this.value)">
+        <option value="">Select Category</option>
+        <option value="Home-page">Home</option>
+        <option value="living">Living Room</option>
+        <option value="bedroom">Bedroom</option>
+        <option value="kitchen">Kitchen</option>
+      </select>
+    </div>
+
+    <div class="gallery">
+
+      <div class="item">
+        <img src="https://i.pinimg.com/originals/5e/0a/e7/5e0ae7fb9e8787b782db160cdb9e7fb9.gif" alt="living room">
+        <p>Living Room</p>
+      </div>
+
+      <div class="item">
+        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/disp/df46b291293171.5e32d372bc5f7.gif"
+          alt="Bedroom">
+        <p>Bed Room</p>
+      </div>
+
+      <div class="item-center">
+        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/hd/e73fbd127166603.613c3c5346de6.gif" alt="kitchen">
+        <p>Kitchen</p>
+      </div>
+
+    </div>
+    <a href="#Home-page" class="back-btn">Back</a>
+  </section>
+
+
+  <section id="living">
+    <div class="headings">
+      <h2>Living Room Designs</h2>
+    </div>
+
+    <div class="box">
+
+      <div class="left">
+        <img src="https://i.pinimg.com/originals/80/62/aa/8062aa94275cafd422c69c6b73e0d15a.jpg">
+        <span class="tag">Modern designs </span>
+      </div>
+
+      <div class="right">
+        <p class="desc">"We bring innovative living room designs to life — combining style, comfort, and smart ideas
+          that make every space uniquely yours."</p>
+      </div>
+    </div><br>
+    <hr>
+
+    <div class="headings-2">
+      <h2>Smart Interior Designs</h2>
+      <p>Transform your living room into a space of elegance and comfort.</p>
+    </div>
+
+    <div class="living-gallery">
+
+      <div class="grid">
+        <img src="https://img.freepik.com/premium-photo/photo-super-white-simple-clean-stylish-interior_729149-7181.jpg"
+          alt="living-room-1">
+        <p>Modern Designs</p>
+      </div>
+
+      <div class="grid">
+        <img src="https://roohome.com/wp-content/uploads/2016/11/Anastasia-Finko.jpg" alt="living-room-2">
+        <p>Elegant Lighting</p>
+      </div>
+
+      <div class="grid">
+        <img src="https://www.luxxu.net/blog/wp-content/uploads/2022/03/Living-room-01-768x768.jpg" alt="living-room-3">
+        <p>Wall Art & Decor</p>
+      </div>
+
+      <div class="grid">
+        <img
+          src="https://archziner.com/wp-content/uploads/2019/01/beige-wall-furniture-wooden-floor-interior-design-ideas-brick-wall-fireplace-glass-coffee-table-3.jpg"
+          alt="living-room-4">
+        <p>Cozy Seating Area</p>
+      </div>
+
+      <div class="grid">
+        <img src="https://i.pinimg.com/originals/69/b6/64/69b66434545b44ab1ae5db2b80fc94a7.jpg" alt="living-room-5">
+        <p>Indian Style</p>
+      </div>
+
+      <div class="grid">
+        <img
+          src="https://thvnext.bing.com/th/id/OIP.eB_MNG-byYRkaDfDM4I7vwAAAA?r=0&o=7&cb=ucfimgc2rm=3&rs=1&pid=ImgDetMain&o=7&rm=3"
+          alt="living-room-6">
+        <p>Natural Light Design</p>
+      </div>
+    </div>
+    <a href="#gallery-page" class="back-btn">Back</a>
+  </section>
+
+
+  <section id="bedroom">
+
+    <div class="intro">
+      <h2>Bedroom Inspirations</h2>
+      <p>Transform your room into a dream space with these ideas.</p>
+    </div>
+
+    <div class="bedroom-gallery">
+
+      <div class="card">
+        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/1400/7564f6141666611.62593487d8dca.jpg"
+          alt="Modern bedroom">
+        <p>Modern Serenity</p>
+      </div>
+
+      <div class="card">
+        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/fs/745c41109960133.5fe05f42baa49.png"
+          alt="Luxury bedroom">
+        <p>Luxury Comfort </p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://www.yankodesign.com/images/design_news/2021/12/bedroom-designs/bedroom_designs_interiors_yanko_design_03.jpg"
+          alt="Cozy Bedroom">
+        <p>Cozy Heaven</p>
+      </div>
+
+      <div class="card">
+        <img src="https://spazio.ae/wp-content/uploads/2023/01/Master-Bedroom_GF_view1_rev_2021-04-29-720x539.jpg"
+          alt="Classic bedroom">
+        <p>Timeless Classic</p>
+      </div>
+
+      <div class="card">
+        <img
+          src="https://thumbs.dreamstime.com/b/biophilic-bedroom-design-biophilic-bedroom-design-features-natural-wood-accents-earthy-tones-creating-calming-atmosphere-319263033.jpg"
+          alt="Nature bedroom">
+        <p>Biophilic Bedroom </p>
+      </div>
+
+    </div>
+    <a href="#gallery-page" class="back-btn">Back</a>
+  </section>
+
+
+  <section id="kitchen">
+
+    <div class="kitchen-heads">
+      <h2>Kitchen Stories</h2>
+      <p>Explore innovative designs that bring warmth, elegance and joy to your every day cooking.</p>
+    </div>
+
+    <div class="kitchen-gallery">
+
+      <div class="box">
+        <div class="left">
+          <img
+            src="https://www.usacabinetstore.com/wp-content/uploads/2022/06/Minimalist-kitchens-will-always-be-in-fashion.jpg"
+            alt="Kitchen Design 1">
+          <span class="tag">Modern & Minimal </span>
+        </div>
+        <div class="right">
+          <p class="desc">A modern minimalist kitchen with Clean lines, smooth surfaces, and neutral tones create a
+            clutter-free environment. Smart storage solutions keep everything organized while natural light and subtle
+            textures add warmth.</p>
+          </div>
+      </div>
+
+      <div class="box">
+        <div class="left">
+          <img
+            src="https://www.sevensbuild.com/wp-content/uploads/2021/12/Wood-Interior-Design-7-Ways-To-Add-Warmth-To-Your-Home-Feature-Image.png"
+            alt="Kitchen Design 2">
+          <span class="tag">Wooden warmth </span>
+        </div>
+        <div class="right">
+          <p class="desc">Wooden interior kitchen design brings a natural warmth. Wood instantly adds coziness and a
+            homely vibe while staying strong and durable for daily use. Its specialty lies in the rich textures and
+            timeless elegance of wood.</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="left">
+          <img
+            src="https://media.designcafe.com/wp-content/uploads/2020/06/23130933/traditional-indian-kitchen-design.jpg"
+            alt="Kitchen Design 3">
+          <span class="tag"> Simple Classic </span>
+        </div>
+        <div class="right">
+          <p class="desc">A simple classic kitchen is easy-to-maintain layout, making everyday cooking smooth and
+            effortless. Its specialty lies in clean finishes, balanced colors, and traditional charm that keep the
+            kitchen welcoming and functional for years.</p>
+        </div>
+      </div>
+
+      <div class="box">
+        <div class="left">
+          <img src="https://interiosplash.com/wp-content/uploads/2024/10/modern-kitchen-6.webp" alt="Kitchen Design 4">
+          <span class="tag">Luxurious</span>
+        </div>
+        <div class="right">
+          <p class="desc">A luxurious kitchen is the premium experience it offers, combining high-quality materials with
+            cutting-edge functionality. Its specialty lies in refined finishes, spacious layouts, and exclusive details.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <div class="back-btn">
+      <a href="#gallery-page">Back</a>
+    </div>
+
+  </section>
+
+
+  <section id="contact">
+    <div class="contact-container">
+      <h2>Contact Us</h2>
+      <p>Have an idea, query, or want to design your dream space? Fill in the details below and let’s connect!</p>
+
+      <form class="contact-form">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" placeholder="Enter your name" required>
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Phone Number</label>
+          <input type="tel" id="phone" placeholder="Enter your phone number">
+        </div>
+
+        <div class="form-group">
+          <label for="address">Address</label>
+          <input type="text" id="address" placeholder="Enter your address">
+        </div>
+
+        <div class="form-group">
+          <label for="interior-type">Interior Decoration Type</label>
+          <select id="interior-type">
+            <option value="" disabled selected>Select type</option>
+            <option>Living Room</option>
+            <option>Bedroom</option>
+            <option>Kitchen</option>
+            <option>Kids Room</option>
+            <option>Full Home Makeover</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="budget">Budget Range</label>
+          <select id="budget">
+            <option value="" disabled selected>Select budget</option>
+            <option>Below ₹50,000</option>
+            <option>₹50,000 - ₹1,00,000</option>
+            <option>₹1,00,000 - ₹3,00,000</option>
+            <option>Above ₹3,00,000</option>
+          </select>
+        </div>
+
+        <div class="form-group full-width">
+          <label for="message">Message / Design Preferences</label>
+          <textarea id="message" placeholder="Write your message here"></textarea>
+        </div>
+
+        <button type="submit">Submit</button>
+      </form>
+  </section>
+
+  <script src="./project.js"></script>
+</body>
+
+</html>
